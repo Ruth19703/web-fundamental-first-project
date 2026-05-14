@@ -3,6 +3,12 @@
     padding: 0;
     box-sizing: border-box;
 }
+body{ 
+    font-family: Arial, sans-serif;
+    color: black;
+    line-height: 1.6;
+   
+}
 .navbar{
     position: fixed;
     top: 0;
@@ -10,7 +16,7 @@
     background: #fff;
     display: flex;
     justify-content: space-between;
-    align-items: center;
+    align-items: center; 
     padding: 18px 40px;
     box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
     z-index: 1000;
@@ -26,6 +32,7 @@
     display: flex;
     gap: 30px;
     list-style: none;
+    text-align: left;
 }
 .nav-links a{
     text-decoration: none;
@@ -33,6 +40,7 @@
     font-size: 16px;
     transition: 0.3s;
     padding: 10px 12px;
+   
 }
 .nav-links a:hover{
     background-color: gray;
@@ -43,11 +51,30 @@
 }
 .hero{
       position: relative;
+       margin: 0;
+    width: 100%;
 }
-hero img{
+.hero img{
     width: 100%;
     height: 90vh;
     object-fit: cover;
+    display: block;
+}
+.hero-text{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    
+    color: white;
+    font-size: 40px;
+    letter-spacing: 4px;
+    font-weight: 300;
+}
+.hero-text span{
+    background: rgba(0,0,0,0.7);
+    padding: 10px 15px;
+    font-weight: 700;
 }
 .container {
     width: 95%;
@@ -95,6 +122,7 @@ section h2{
 }
 .team-card img {
     width: 100%;
+    filter: grayscale(70%);
 
 }
 .team-card h3 {
@@ -122,20 +150,56 @@ section h2{
     margin: 60px;
 }
 
-.hero {
-    margin: 50px;
+
+.contact-form{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.contact-form input.
+.contact-form textarea {
+    padding: 14px;
+    border: 1px solid #ccc;
+    width: 100%;
+}
+.contact-form textarea{
+    min-height: 150px;
+    resize: vertical;
+}
+contact-form button{
+    width: fit-content;
+    padding: 14px 28px;
+    border: none;
+    background: black;
+    color: white;
+    cursor: pointer;
+    width: 20%;
+
+}
+.contact-form button{
+    width: 20%;
     height: 30%;
 
 }
-section h3{
-    font-size: 28px;
-    border-bottom: 1px solid black;
-    margin-bottom: 30px;
-    padding-bottom: 15px;
-    margin-top: 60px;
-    color: black;
-    text-decoration: none;
+.hero p{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 30px;
+    letter-spacing: 4px;
+    font-weight: 300;
+
 }
-.section a{
-    text-decoration: none;
+.hero span{
+    background-color: rgba(0,0,0,0.7);
+    padding: 10px 15px;
+    color:white;
+    font-weight: bold;
+}
+.img{
+padding-top: 40px;
+   
+
 }
